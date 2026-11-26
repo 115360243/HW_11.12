@@ -5,7 +5,7 @@ int main()
 {
     system("chcp 65001>nul");
     char AL;
-    printf("請輸入一個字母:");
+    printf("請輸入一個字母(大寫):");
     scanf("%c",&AL);
     printf("%c",alphabet(AL));
 
