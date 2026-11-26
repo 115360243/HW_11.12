@@ -22,12 +22,16 @@ int main(void)
             gameStatus=WON;
             break;
         case 2:
-        case 3:
-        case 12:
-            gameStatus=CONTINUE;
-            myPoint=sum;
-            printf("Point is %d\n",myPoint);
-            break;
+		case 3:
+		case 12:
+			gameStatus=LOST;
+			break;
+
+		default:
+			gameStatus=CONTINUE;
+			myPoint=sum;
+			printf("Point is %d\n",myPoint);
+			break;
     }
 
     while(gameStatus==CONTINUE)
