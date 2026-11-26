@@ -41,7 +41,8 @@ int main(void)
         {
             gameStatus=WON;
         }
-        else{
+        else
+        {
             if(sum==7)
             {
                 gameStatus=LOST;
